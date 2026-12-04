@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.rwm.verification.v1",
+ "command": "python3 -I verify_rwm_offline.py <bundle>",
+ "exit": 0,
+ "output": "45/45 checks passed\n"
+}
